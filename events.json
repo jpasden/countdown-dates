@@ -1,41 +1,143 @@
 {
   "categories": [
-    { "id": "birthdays", "label": "Birthdays", "color": "#D4537E", "emoji": "🎂" },
-    { "id": "travel",    "label": "Travel",    "color": "#1D9E75", "emoji": "✈️" },
-    { "id": "holidays",  "label": "Holidays",  "color": "#3B8B2F", "emoji": "🎄" },
-    { "id": "school",    "label": "School",    "color": "#BA7517", "emoji": "🎓" },
-    { "id": "family",    "label": "Family",    "color": "#7F77DD", "emoji": "💍" }
+    {
+      "id": "birthdays",
+      "label": "Birthdays",
+      "color": "#D4537E",
+      "emoji": "🎂"
+    },
+    {
+      "id": "travel",
+      "label": "Travel",
+      "color": "#1D9E75",
+      "emoji": "✈️"
+    },
+    {
+      "id": "holidays",
+      "label": "Holidays",
+      "color": "#3B8B2F",
+      "emoji": "🎄"
+    },
+    {
+      "id": "school",
+      "label": "School",
+      "color": "#4A90D9",
+      "emoji": "🏫"
+    }
   ],
   "events": [
     {
       "id": "spain-2026",
       "name": "Spain Trip",
-      "emoji": "✈️",
       "category": "travel",
-      "date": "2026-07-10",
-      "note": "Flight departs 09:00 PVG"
+      "date": "2026-07-20",
+      "emoji": "✈️"
     },
     {
       "id": "christmas-2026",
       "name": "Christmas",
-      "emoji": "🎄",
       "category": "holidays",
-      "date": "2026-12-25"
+      "date": "2026-12-25",
+      "emoji": "🎄"
     },
     {
       "id": "summer-break-2026",
-      "name": "Summer Break",
-      "emoji": "🌞",
+      "name": "QD Summer Break",
       "category": "school",
-      "date": "2026-06-20",
+      "date": "2026-07-01",
+      "emoji": "🌞",
       "note": "Last day of school"
+    },
+    {
+      "id": "atlanta-travel",
+      "name": "Trip to Atlanta",
+      "category": "travel",
+      "date": "2026-07-03",
+      "emoji": "✈️"
     },
     {
       "id": "new-year-2027",
       "name": "New Year",
-      "emoji": "🎆",
       "category": "holidays",
-      "date": "2027-01-01"
+      "date": "2027-01-01",
+      "emoji": "🎆"
+    },
+    {
+      "id": "john-bday",
+      "name": "John's B-day",
+      "category": "birthdays",
+      "date": "2026-04-30",
+      "emoji": "🎂"
+    },
+    {
+      "id": "ss-bday",
+      "name": "Shen's B-day",
+      "category": "birthdays",
+      "date": "2026-04-16",
+      "emoji": "🎂"
+    },
+    {
+      "id": "alana-bday",
+      "name": "Alana's B-day",
+      "category": "birthdays",
+      "date": "2027-11-11",
+      "emoji": "🎂"
+    },
+    {
+      "id": "isaac-bday",
+      "name": "Isaac's B-day",
+      "category": "birthdays",
+      "date": "2027-01-20",
+      "emoji": "🎂"
+    },
+    {
+      "id": "amy-bday",
+      "name": "Amy's B-day",
+      "category": "birthdays",
+      "date": "2026-10-24",
+      "emoji": "🎂"
+    },
+    {
+      "id": "grace-bday",
+      "name": "Grace's B-day",
+      "category": "birthdays",
+      "date": "2027-03-20",
+      "emoji": "🎂"
+    },
+    {
+      "id": "ella-bday",
+      "name": "Ella's B-day",
+      "category": "birthdays",
+      "date": "2027-11-11",
+      "emoji": "🎂"
+    },
+    {
+      "id": "orion-bday",
+      "name": "Orion's B-day",
+      "category": "birthdays",
+      "date": "2026-04-26",
+      "emoji": "🎂"
+    },
+    {
+      "id": "eva-bday",
+      "name": "Eva's B-day",
+      "category": "birthdays",
+      "date": "2026-04-16",
+      "emoji": "🎂"
+    },
+    {
+      "id": "dad-bday",
+      "name": "Dad's B-day",
+      "category": "birthdays",
+      "date": "2026-05-08",
+      "emoji": "🎂"
+    },
+    {
+      "id": "mom-bday",
+      "name": "Mom's B-day",
+      "category": "birthdays",
+      "date": "2027-01-30",
+      "emoji": "🎂"
     }
   ]
 }
