@@ -1,0 +1,41 @@
+{
+  "categories": [
+    { "id": "birthdays", "label": "Birthdays", "color": "#D4537E", "emoji": "🎂" },
+    { "id": "travel",    "label": "Travel",    "color": "#1D9E75", "emoji": "✈️" },
+    { "id": "holidays",  "label": "Holidays",  "color": "#3B8B2F", "emoji": "🎄" },
+    { "id": "school",    "label": "School",    "color": "#BA7517", "emoji": "🎓" },
+    { "id": "family",    "label": "Family",    "color": "#7F77DD", "emoji": "💍" }
+  ],
+  "events": [
+    {
+      "id": "spain-2026",
+      "name": "Spain Trip",
+      "emoji": "✈️",
+      "category": "travel",
+      "date": "2026-07-10",
+      "note": "Flight departs 09:00 PVG"
+    },
+    {
+      "id": "christmas-2026",
+      "name": "Christmas",
+      "emoji": "🎄",
+      "category": "holidays",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "summer-break-2026",
+      "name": "Summer Break",
+      "emoji": "🌞",
+      "category": "school",
+      "date": "2026-06-20",
+      "note": "Last day of school"
+    },
+    {
+      "id": "new-year-2027",
+      "name": "New Year",
+      "emoji": "🎆",
+      "category": "holidays",
+      "date": "2027-01-01"
+    }
+  ]
+}
